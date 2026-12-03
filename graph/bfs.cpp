@@ -34,7 +34,7 @@ public:
     void bfs(){
         queue<int> q;
         vector<bool> vis(v, false);
-        q.push(0);
+        q.push(2);
         vis[0] = true;
 
         while(!q.empty()){
